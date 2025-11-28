@@ -1,0 +1,272 @@
+       <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LazerTechs — Food at Your Comfort</title>
+  <meta name="description" content="LazerTechs — Fresh food delivered fast. Order, reserve, or visit us.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="./testing.css">
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">
+        <img src="./img/stock-vector-f-letter-logo-text-f-type-f-logo-typography-letter-alphabet-font-f-logo-fully-editable-2506785265.jpg" alt="LazerTechs logo" class="brand-img">
+        <div class="brand-text">
+          <div class="brand-name">🍽 LazerTechs <span class="brand-emoji">🍕</span></div>
+          <div class="brand-slogan">Food at Your Comfort</div>
+        </div>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#chefs">Chefs</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-buttons">
+        <button class="btn ghost" id="view-menu">View Menu</button>
+        <button class="btn primary" id="order-now">Order Now</button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SLIDER -->
+  <main>
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="hero-slides" data-autoplay="true" data-interval="5000">
+        <!-- slides: change images in ./img/ -->
+        <figure class="hero-slide active" data-src="./img/slider1.jpg">
+          <img src="./img/rp2.jpg" alt="Wood-fired pizza on board">
+        </figure>
+        <figure class="hero-slide" data-src="./img/slider2.jpg">
+          <img src="./img/rp3.jpg" alt="Burger with fries">
+        </figure>
+        <figure class="hero-slide" data-src="./img/slider3.jpg">
+          <img src="./img/rp4.jpg" alt="Creamy pasta">
+        </figure>
+        <figure class="hero-slide" data-src="./img/slider4.jpg">
+          <img src="./img/rp5.jpg" alt="Decadent dessert">
+        </figure>
+      </div>
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content container">
+        <span class="eyebrow">Fresh • Fast • Friendly</span>
+        <h1 class="hero-title">Delicious food, delivered fast — or served with love.</h1>
+        <p class="hero-sub">From wood-fired pizzas to chef-crafted pastas. Order for delivery, pickup, or reserve a table.</p>
+        <div class="hero-ctas">
+          <button class="btn primary" id="cta-order">Order Now</button>
+          <button class="btn ghost" id="cta-book">Reserve Table</button>
+        </div>
+      </div>
+
+      <button class="hero-arrow left" id="hero-prev" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="hero-arrow right" id="hero-next" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
+
+      <div class="hero-dots" aria-hidden="false"></div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features container">
+      <article class="feature">
+        <i class="fa-solid fa-bolt"></i>
+        <h3>Fast Delivery</h3>
+        <p>Get hot food to your door in record time.</p>
+      </article>
+      <article class="feature">
+        <i class="fa-solid fa-seedling"></i>
+        <h3>Fresh Ingredients</h3>
+        <p>Local produce and premium ingredients only.</p>
+      </article>
+      <article class="feature">
+        <i class="fa-solid fa-star"></i>
+        <h3>Top Rated</h3>
+        <p>Rave reviews from real customers.</p>
+      </article>
+      <article class="feature">
+        <i class="fa-solid fa-clock"></i>
+        <h3>Open Late</h3>
+        <p>We serve from 9:00 AM — 11:00 PM daily.</p>
+      </article>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="container section-menu">
+      <div class="section-head">
+        <h2>Our Menu</h2>
+        <p class="muted">Explore chef favorites — click order to start your checkout (demo cart).</p>
+      </div>
+
+      <div class="menu-grid">
+        <!-- card 1 -->
+        <article class="menu-card">
+          <img src="./img/rp3.jpg" alt="Margherita pizza">
+          <div class="menu-meta">
+            <h3>Margherita Pizza</h3>
+            <p class="muted">Tomato, mozzarella, basil</p>
+            <div class="menu-bottom">
+              <div class="price">₦3,500</div>
+              <button class="btn small order-btn" data-item="Margherita Pizza" data-price="3500">Order</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- card 2 -->
+        <article class="menu-card">
+          <img src="./img/rp6.jpg" alt="Pepperoni pizza">
+          <div class="menu-meta">
+            <h3>Pepperoni Deluxe</h3>
+            <p class="muted">Spicy pepperoni, extra cheese</p>
+            <div class="menu-bottom">
+              <div class="price">₦4,200</div>
+              <button class="btn small order-btn" data-item="Pepperoni Deluxe" data-price="4200">Order</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- card 3 -->
+        <article class="menu-card">
+          <img src="./img/rp5.jpg" alt="Italian pasta">
+          <div class="menu-meta">
+            <h3>Italian Pasta</h3>
+            <p class="muted">Creamy tomato sauce, parmesan</p>
+            <div class="menu-bottom">
+              <div class="price">₦2,800</div>
+              <button class="btn small order-btn" data-item="Italian Pasta" data-price="2800">Order</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- card 4 -->
+        <article class="menu-card">
+          <img src="./img/rp4.jpg" alt="Fresh salad">
+          <div class="menu-meta">
+            <h3>Fresh Salad</h3>
+            <p class="muted">Greens, citrus dressing</p>
+            <div class="menu-bottom">
+              <div class="price">₦2,000</div>
+              <button class="btn small order-btn" data-item="Fresh Salad" data-price="2000">Order</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="container about-section">
+      <div class="about-grid">
+        <img src="./img/rp2.jpg" alt="Kitchen and chefs">
+        <div>
+          <h2>About LazerTechs</h2>
+          <p>We pair artisanal cooking with fast delivery. Our chefs craft every order from scratch using local produce and tried-and-tested recipes. We focus on taste, speed, and consistency.</p>
+          <p class="muted">Family-owned. Delivery, pickup and dine-in. Catering available for events.</p>
+          <div class="cta-row">
+            <button class="btn primary">Order Online</button>
+            <button class="btn ghost">View Catering</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHEFS -->
+    <section id="chefs" class="container chefs-section">
+      <h2>Meet Our Chefs</h2>
+      <div class="chefs-grid">
+        <div class="chef-card">
+          <img src="./img/IMG_25680511_080841.jpg" alt="Chef 1">
+          <h4>Chef Paul Opaaje</h4>
+          <p class="muted">Founder — Food & Tech Specialist</p>
+        </div>
+        <div class="chef-card">
+          <img src="./img/WIN_20250205_20_14_36_Pro.jpg" alt="Chef 2">
+          <h4>Chef Mary Opaaje</h4>
+          <p class="muted">Head Chef — Food Specialist</p>
+        </div>
+        <div class="chef-card">
+          <img src="./img/WIN_20250205_20_12_37_Pro.jpg" alt="Chef 3">
+          <h4>Chef Racheal Aluko</h4>
+          <p class="muted">Pastry & Desserts</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->h
+ 
+ l;,c6   <section id="testimonials" class="container">
+      <h2>What customers say</h2>
+      <div class="reviews">
+        <div class="review active"><qc:\U0sers\HP\Desktop\visual studio code for beginners>Hot and delicious, delivered fast — amazing!</q><strong>- Sarah J.</strong></div>
+        <div class="review"><q>Great family menu and friendly staff.</q><strong>- David O.</strong></div>
+        <div class="review"><q>I love their crust — perfect every time.</q><strong>- Aisha M.</strong></div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="container">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <img src="./img/rp2.jpg" alt="gallery image" class="lightbox">
+        <img src="./img/rp3.jpg" alt="gallery image" class="lightbox">
+        <img src="./img/rp4.jpg" alt="gallery image" class="lightbox">
+        <img src="./img/rp5.jpg" alt="gallery image" class="lightbox">
+      </div>
+    </section>
+
+    <!-- CONTACT & RESERVATION -->
+    <section id="contact" class="container contact-section">
+      <h2>Contact & Reservations</h2>
+      <div class="contact-grid">
+        <form id="contactForm" class="contact-form" aria-label="Contact form">
+          <input name="name" placeholder="Your name" required>
+          <input name="email" type="email" placeholder="Email" required>
+          <input name="phone" placeholder="Phone">
+          <textarea name="message" rows="4" placeholder="Message or reservation details" required></textarea>
+          <div class="form-row">
+            <button class="btn primary" type="submit">Send Message</button>
+            <button class="btn ghost" type="button" id="call-us">Call Us</button>
+          </div>
+        </form>
+
+        <div class="contact-info">
+          <h3>Visit Us</h3>
+          <p class="muted"> 7, ogo oluwa Street, bariga, Lagos, Nigeria>
+          <p class="muted">Phone: +234 706 644 2920</p>
+          <p class="muted">Email: paulstema@gmail.com</p>
+          <div class="map-placeholder">Map — i dont know how to do this yet so maybe later</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>LazerTechs</strong>
+        <div class="muted">Fresh food & faster delivery</div>
+      </div>
+      <nav class="footer-links">
+        <a class="footer-links-a" href="#menu">Menu</a><a class="footer-links-a" href="#contact">Contact</a><a class="footer-links-a" href="#gallery">Gallery</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX (hidden) -->
+  <div id="lightbox" class="lightbox-modal" aria-hidden="true"><img src="" alt=""><button id="lightbox-close" aria-label="Close">×</button></div>
+
+  <script src="./testing.js"></script>
+</body>
+</html>
